@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.12",
-    "notes":  "新增「下载」：贴链接或手机分享口令就能下抖音、快手、小红书、B 站、YouTube、TikTok 等的视频（不登录、无水印、不重新压缩），各页面视频旁边也有下载按钮；主页批量下载；文案提取（视频转文字、点一句跳到那一秒、AI 校对、总结和拆解爆款结构）。换了新图标「海上日出」。",
-    "pub_date":  "2026-10-26T06:13:32Z",
+    "version":  "0.9.16",
+    "notes":  "早晨页改成网站大屏（kirinwhip.com 今天的数字、近 7 / 30 天访客和订单图、转化漏斗）；左边菜单放大、去掉数字；收件箱：两个邮箱分清楚、读已发送、垃圾邮件 / 已删除 / 归档文件夹、写邮件（AI 帮写）、转发、附件打开和另存为；待回只算客户、订单和达人；品牌档案不用审，指定文件夹和网站让 AI 自己学；下拉框改成深色。",
+    "pub_date":  "2026-11-19T08:58:24Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUk8zbTJxRkMwUk10NTJGQVhZbVJMdHZmVGVwWFhkdm1vWHJaVlVXbmExNSs3TTlycXl1VnNmOVpETEg2c05RbW4rMEVsMVRVNjhBclQyekdnQ2Rra1pkK29zYjBFMGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTk1MjEyCWZpbGU66KeC5r6cXzAuOS4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjEyCkxhQlcrbkZreng1Q0R6dktaY2Uxa3dQU3lMTEUvSGsyZzB4R25NMlJTNXFvQ1pPemlWSms1aWNaRTdyZWdzRkpkWWcwaUFXbHRMLzlNcUJxZWN2eERnPT0K",
-                                             "url":  "https://github.com/KirinWhip/guanlan-releases/releases/download/v0.9.12/Guanlan_0.9.12_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUk8zbTJxRkMwUlB1TXQreWtXdHhpcVJFc1RPTkJBUzd6WlNFL2RQMWxDbVVLNUtxb1JRY3V3a3owc0lrQlBjN3hhK1ZCUnMrS3UyRzBzQUJZUGhnNWdjK3ZvQUtMR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDc4NzA0CWZpbGU66KeC5r6cXzAuOS4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjE2CmFYcytUbFpYTHc3UzRFTUt3UVdmYlZjRlZORm11UGRxNFJWbFJidGx1MnQvU2ZnTGRYWHVldER5N1BNL3YwS2pjMzZqdWNIU1hCeTdWdWk5OGh2dEFRPT0K",
+                                             "url":  "https://github.com/KirinWhip/guanlan-releases/releases/download/v0.9.16/Guanlan_0.9.16_x64-setup.exe"
                                          }
                   }
 }
