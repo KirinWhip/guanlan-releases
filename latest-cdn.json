@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.16",
-    "notes":  "早晨页改成网站大屏（kirinwhip.com 今天的数字、近 7 / 30 天访客和订单图、转化漏斗）；左边菜单放大、去掉数字；收件箱：两个邮箱分清楚、读已发送、垃圾邮件 / 已删除 / 归档文件夹、写邮件（AI 帮写）、转发、附件打开和另存为；待回只算客户、订单和达人；品牌档案不用审，指定文件夹和网站让 AI 自己学；下拉框改成深色。",
-    "pub_date":  "2026-11-19T08:58:24Z",
+    "version":  "0.9.19",
+    "notes":  "整体改版：界面配色和字号重做；收件箱改成列表加整页对话，推销邮件单独归类；订单里能看物流单号、一键到网页查；访客雷达新增热门商品、来源效果、值得看的访客，地名和商品名用中文；首页改成今天要处理加每日简报；视频下载页重排。",
+    "pub_date":  "2026-11-28T01:10:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUk8zbTJxRkMwUlB1TXQreWtXdHhpcVJFc1RPTkJBUzd6WlNFL2RQMWxDbVVLNUtxb1JRY3V3a3owc0lrQlBjN3hhK1ZCUnMrS3UyRzBzQUJZUGhnNWdjK3ZvQUtMR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDc4NzA0CWZpbGU66KeC5r6cXzAuOS4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjE2CmFYcytUbFpYTHc3UzRFTUt3UVdmYlZjRlZORm11UGRxNFJWbFJidGx1MnQvU2ZnTGRYWHVldER5N1BNL3YwS2pjMzZqdWNIU1hCeTdWdWk5OGh2dEFRPT0K",
-                                             "url":  "https://github.com/KirinWhip/guanlan-releases/releases/download/v0.9.16/Guanlan_0.9.16_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUk8zbTJxRkMwUktWN0VPQjd0dXlBM2VkMGlyTVd5d0grV1pXenVwSUFaYitZWUVKV0hzOXIvbXdyanJWMC9seHcxdmhkaVl5akF1K0FqKzNRc2RDMTRwTmVOWGF3Wmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODI4MjU3CWZpbGU66KeC5r6cXzAuOS4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjE5Cm5xSUMyb0JDSm16K3djQkpyMnRqaEtyV1ZmRnNwK3dnVGlHc3VDbnRibFozODFZeDRNRi84Z1RPSVd1TGtWMTE2YnFXenRaTWlRdlExOFJwTnZkQ0JRPT0K",
+                                             "url":  "https://github.com/KirinWhip/guanlan-releases/releases/download/v0.9.19/Guanlan_0.9.19_x64-setup.exe"
                                          }
                   }
 }
