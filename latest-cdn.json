@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.19",
-    "notes":  "整体改版：界面配色和字号重做；收件箱改成列表加整页对话，推销邮件单独归类；订单里能看物流单号、一键到网页查；访客雷达新增热门商品、来源效果、值得看的访客，地名和商品名用中文；首页改成今天要处理加每日简报；视频下载页重排。",
-    "pub_date":  "2026-11-28T01:10:58Z",
+    "version":  "0.9.20",
+    "notes":  "订单里能看到发货日期、快递公司、单号和查询按钮；订单商品显示中文名和规格（重量、把手）；「可能该查一下物流」改按发货时间算；推销邮件的中文摘要不再写成像客户的话。",
+    "pub_date":  "2026-11-28T02:01:42Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUk8zbTJxRkMwUktWN0VPQjd0dXlBM2VkMGlyTVd5d0grV1pXenVwSUFaYitZWUVKV0hzOXIvbXdyanJWMC9seHcxdmhkaVl5akF1K0FqKzNRc2RDMTRwTmVOWGF3Wmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODI4MjU3CWZpbGU66KeC5r6cXzAuOS4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjE5Cm5xSUMyb0JDSm16K3djQkpyMnRqaEtyV1ZmRnNwK3dnVGlHc3VDbnRibFozODFZeDRNRi84Z1RPSVd1TGtWMTE2YnFXenRaTWlRdlExOFJwTnZkQ0JRPT0K",
-                                             "url":  "https://github.com/KirinWhip/guanlan-releases/releases/download/v0.9.19/Guanlan_0.9.19_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUk8zbTJxRkMwUkpXbE9NdHJtY0M1TXo5SEZPR3BFdGloRWI5MGFBVDNkcVpjYWhqMXduR0pZcVRLTFhzblVtQmlvaUxRQmlaOXd6MHRob2RzNzVGU0pXWXpXNlkwOWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODMxMzAyCWZpbGU66KeC5r6cXzAuOS4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjIwCjdHUVNPb0MvZGpVblJiYi92Z2RUUkRBVHFhWmp3dnpyUVdRZXhLVnFReXNJSndUR09qamVFYVhmZENYSWNkNVRVaVdYdm5YZWpTYUl0N3BaaWE0WEJBPT0K",
+                                             "url":  "https://github.com/KirinWhip/guanlan-releases/releases/download/v0.9.20/Guanlan_0.9.20_x64-setup.exe"
                                          }
                   }
 }
